@@ -1,3 +1,7 @@
+# Deprecation
+
+This functionality was migrated into JME core. By turning on asserts in JMonkeyEngine these checks now happen automatically (from JME 3.9.0)
+
 # Thread warden
 
 Thread warden is for diagnosing bugs associated with mutating the JMonkeyEngine scene graph from a thread other than the main thread. This can cause strange assertion or IllegalStateExceptions. 
